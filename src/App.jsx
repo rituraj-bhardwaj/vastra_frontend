@@ -7,9 +7,10 @@ function App() {
   return (
     <>
       <h1>Welcome to Vastra Official</h1>
-      <li>
-        <ul>Abhishek Raj</ul>
-      </li>
+      <ol>
+          <li>Abhishek Raj</li>
+          <li>Rituraj Bhardwaj</li>
+      </ol>
     </>
   )
 }
