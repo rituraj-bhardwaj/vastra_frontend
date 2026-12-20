@@ -1,14 +1,18 @@
-import { useState } from 'react'
-import './App.css'
+import Navbar from "./Layouts/Navbar.jsx";
+import Footer from "./Layouts/Footer.jsx";
+import Signup from "./Pages/signUp.jsx";
+import Login from "./Pages/logIn.jsx";
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
+  // const { toast } = useTrialRoom();
 
   return (
-    <>
-      <h1>Welcome to Vastra Official</h1>
-    </>
-  )
+    <div id="top" className="min-h-screen bg-canvas text-ink">
+      <Navbar />
+      {/* Everything should be attatched here only */}
+      <Signup />
+      <Login />
+      <Footer />
+    </div>
+  );
 }
-
-export default App
