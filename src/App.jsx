@@ -7,12 +7,8 @@ export default function App() {
   // const { toast } = useTrialRoom();
 
   return (
-    <div id="top" className="min-h-screen bg-canvas text-ink">
-      <Navbar />
-      {/* Everything should be attatched here only */}
-      <Signup />
-      <Login />
-      <Footer />
-    </div>
-  );
+    <>
+      <h1>Welcome to Vastra Official</h1>
+    </>
+  )
 }
