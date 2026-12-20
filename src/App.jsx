@@ -1,19 +1,53 @@
-import { useState } from 'react'
-import './App.css'
+// import Navbar from "./Layouts/Navbar.jsx";
+// import Footer from "./Layouts/Footer.jsx";
+// import Signup from "./Pages/signUp.jsx";
+// import Login from "./Pages/logIn.jsx";
 
-function App() {
-  const [count, setCount] = useState(0)
+// export default function App() {
+//   // const { toast } = useTrialRoom();
 
+//   return (
+//     <>
+//       {/* <Navbar />
+//       <Signup />
+//       <Login />
+//       <h1>Welcome to Vastra Official</h1>
+//       <Footer /> */}
+
+//       <Router>
+//         <Navbar />
+//         <Routes>
+//           {/* <Route path="/home" element={<Appointment />} /> */}
+//           <Route path="/" element={<Login />} />
+//           <Route path="/about" element={<Signup />} />
+//         </Routes>
+//         <Footer />
+//         {/* <ToastContainer position="top-center" /> */}
+//       </Router>
+//     </>
+//   );
+// }
+
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+
+import Navbar from "./Layouts/Navbar.jsx";
+import Footer from "./Layouts/Footer.jsx";
+import Signup from "./Pages/signUp.jsx";
+import Login from "./Pages/logIn.jsx";
+import Home from "./Pages/Home.jsx";
+
+export default function App() {
   return (
-    <>
-      <h1>Welcome to Vastra Official</h1>
-      <ol>
-          <li>Abhishek Raj</li>
-          <li>Rituraj Bhardwaj</li>
-          <li>Ashish Kumar Anand</li>
-      </ol>
-    </>
-  )
-}
+    <Router>
+      <Navbar />
 
-export default App
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
+      </Routes>
+
+      <Footer />
+    </Router>
+  );
+}
